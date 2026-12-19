@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.7.1](https://github.com/m1sk9/HoneyPot/compare/honeypot-v0.7.0...honeypot-v0.7.1) (2026-12-19)
+
+
+### Miscellaneous
+
+* **deps:** update rust crate rustls to v0.23.49 ([#81](https://github.com/m1sk9/HoneyPot/issues/81)) ([2543233](https://github.com/m1sk9/HoneyPot/commit/25432332dd396bd37db098758e4812adba493ac7))
+* **deps:** update rust crate tokio to v1.54.2 ([#82](https://github.com/m1sk9/HoneyPot/issues/82)) ([ef458f3](https://github.com/m1sk9/HoneyPot/commit/ef458f3433492269421cb2c577e9176d52e1a0ec))
+
 ## [0.7.0](https://github.com/m1sk9/HoneyPot/compare/honeypot-v0.6.2...honeypot-v0.7.0) (2026-12-16)
 
 
