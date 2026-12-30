@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.7.1](https://github.com/m1sk9/HoneyPot/compare/honeypot-v0.7.0...honeypot-v0.7.1) (2026-12-30)
+
+
+### Miscellaneous
+
+* **deps:** update codecov/codecov-action action to v7.2.0 ([#87](https://github.com/m1sk9/HoneyPot/issues/87)) ([1446b0d](https://github.com/m1sk9/HoneyPot/commit/1446b0de79fd1c76a87c492d02ac1b9bcdd7471d))
+* **deps:** update rust crate rustls to v0.23.49 ([#81](https://github.com/m1sk9/HoneyPot/issues/81)) ([2543233](https://github.com/m1sk9/HoneyPot/commit/25432332dd396bd37db098758e4812adba493ac7))
+* **deps:** update rust crate thiserror to v2.0.22 ([#85](https://github.com/m1sk9/HoneyPot/issues/85)) ([8ff9070](https://github.com/m1sk9/HoneyPot/commit/8ff9070193432d674f52b8d38baa7509d4402bf0))
+* **deps:** update rust crate thiserror to v2.0.24 ([#86](https://github.com/m1sk9/HoneyPot/issues/86)) ([46af7e1](https://github.com/m1sk9/HoneyPot/commit/46af7e1a6325e3772ebd2d3429d00f869616edb7))
+* **deps:** update rust crate tokio to v1.54.2 ([#82](https://github.com/m1sk9/HoneyPot/issues/82)) ([ef458f3](https://github.com/m1sk9/HoneyPot/commit/ef458f3433492269421cb2c577e9176d52e1a0ec))
+* **deps:** update rust crate tokio to v1.55.0 ([#84](https://github.com/m1sk9/HoneyPot/issues/84)) ([971e05f](https://github.com/m1sk9/HoneyPot/commit/971e05f81d2c3cdf93986805a773c870437e7126))
+
 ## [0.7.0](https://github.com/m1sk9/HoneyPot/compare/honeypot-v0.6.2...honeypot-v0.7.0) (2026-12-16)
 
 
